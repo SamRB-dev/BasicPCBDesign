@@ -1,0 +1,24 @@
+# Altium Designer generated files
+__Previews/
+History/
+Project Logs*/
+
+# CAMtastic viewer files
+*.Cam
+*.cam
+
+# Altium temporary and backup files
+*.PcbDoc.htm
+*.SchDoc.htm
+*.PrjPcbStructure
+*.DRU
+*.REP
+*.apr
+*.LOG
+*.log
+
+# Design Rule Verification reports
+Design Rule Check*
+
+# Status and lock files
+*.lck
